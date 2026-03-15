@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🧠 Quiz Game!</h1>
+
+  <div id="info">Question 1 of 5 &nbsp;|&nbsp; Score: 0</div>
+  <div id="questionBox">Loading question...</div>
+  <div id="feedback"></div>
+
+  <div id="answerButtons">
+    <button class="answerBtn" onclick="checkAnswer(0)"></button>
+    <button class="answerBtn" onclick="checkAnswer(1)"></button>
+    <button class="answerBtn" onclick="checkAnswer(2)"></button>
+    <button class="answerBtn" onclick="checkAnswer(3)"></button>
+  </div>
+
+  <button id="nextBtn" onclick="nextQuestion()">Next ➡️</button>
+
+  <div id="resultsBox">
+    <p id="finalMessage"></p>
+    <button id="playAgainBtn" onclick="startGame()">🔄 Play Again</button>
+  </div>
+
+  
+   <script src="app.js"></script>
+</body>
+</html>
